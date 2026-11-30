@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hansen Façade Passport – Digbeth Building A</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="lib/app.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand">
+      <div class="logo">H</div>
+      <div>
+        <div class="title">Hansen Façade Passport</div>
+        <div class="subtitle">Digital Façade Management &amp; Golden Thread of Information</div>
+      </div>
+    </div>
+    <div class="projinfo" id="projinfo"></div>
+    <div id="kpis" class="kpis"></div>
+    <div class="topactions">
+      <button class="btn ghost" id="btnHelp" title="How to use / presentation script">?</button>
+      <button class="btn ghost" id="btnG3" title="Evidence readiness overview">Gateway 3 evidence</button>
+      <button class="btn ghost" id="btnMenu" title="Save / export / settings">⋯</button>
+    </div>
+  </header>
+  <nav id="modebar"></nav>
+  <div id="main">
+    <aside id="left" class="panel">
+      <div class="search">
+        <input id="search" placeholder="Search Panel ID / element ID / IFC GUID…" autocomplete="off">
+        <div id="searchres" class="searchres"></div>
+      </div>
+      <div id="leftcontent"></div>
+    </aside>
+    <section id="viewer">
+      <canvas id="c"></canvas>
+      <div id="toolbar" class="toolbar"></div>
+      <div id="legend" class="legend"></div>
+      <div id="vinfo" class="vinfo"></div>
+      <div id="notice" class="notice"></div>
+      <div id="loading"><div class="ld"><div class="spinner"></div><div id="loadmsg">Loading IFC geometry…</div></div></div>
+    </section>
+    <aside id="right" class="panel collapsed">
+      <div id="card"></div>
+    </aside>
+  </div>
+  <section id="bottom" class="collapsed">
+    <div class="btabs" id="btabs"></div>
+    <div class="bcontent" id="bcontent"></div>
+  </section>
+</div>
+<div id="modal" class="modal hidden"><div class="mbox"><div class="mhead"><div id="mtitle"></div><div class="mtools" id="mtools"></div><button class="btn ghost" id="mclose">✕</button></div><div class="mbody" id="mbody"></div></div></div>
+<div id="lightbox" class="lightbox hidden"></div>
+<div id="menu" class="menu hidden"></div>
+<input type="file" id="fileinput" class="hidden">
+<script src="data/data.js"></script>
+<script src="data/model.js"></script>
+<script src="lib/app.js"></script>
+</body>
+</html>
